@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Lvr11RhGJsU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\koroe\\source\\repos\\Test#1\\Test#2\\Test#2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\koroe\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
+    "C:\\Users\\koroe\\.nuget\\packages\\system.diagnostics.eventlog\\6.0.0\\system.diagnostics.eventlog.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
